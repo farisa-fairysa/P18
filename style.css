@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;          /* cegah scroll saat tombol pindah */
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #fff;
+}
+
+h1 {
+  font-size: 20px;
+  margin: 40px 0 10px;
+}
+
+p {
+  font-size: 14px;
+  margin: 0;
+}
+
+#tombol {
+  position: absolute;        /* supaya bisa dipindah ke posisi mana saja */
+  top: 110px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 24px;
+  background: blue;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: top 0.25s, left 0.25s;   /* gerakan halus */
+}
